@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Choose Your Plan</h1>
+
+        <p class="subtitle">Simple pricing for everyone</p>
+
+        <div class="toggle-section">
+
+            <span>Monthly</span>
+
+            <label class="switch">
+                <input type="checkbox" id="billingToggle">
+                <span class="slider"></span>
+            </label>
+
+            <span>Yearly</span>
+
+        </div>
+
+        <div class="pricing-cards">
+
+            <!-- Basic Plan -->
+
+            <div class="card">
+
+                <h2>Basic</h2>
+
+                <p>For individuals</p>
+
+                <h3 class="price" data-monthly="199" data-yearly="1990">
+                    ₹199 <small>/month</small>
+                </h3>
+
+                <ul>
+                    <li>✔ 5 Projects</li>
+                    <li>✔ Basic Support</li>
+                    <li>✔ 10 GB Storage</li>
+                </ul>
+
+                <button class="start-btn" data-plan="Basic">
+                    Get Started
+                </button>
+
+            </div>
+
+            <!-- Pro Plan -->
+
+            <div class="card popular">
+
+                <span class="badge">POPULAR</span>
+
+                <h2>Pro</h2>
+
+                <p>For professionals</p>
+
+                <h3 class="price" data-monthly="499" data-yearly="4990">
+                    ₹499 <small>/month</small>
+                </h3>
+
+                <ul>
+                    <li>✔ Unlimited Projects</li>
+                    <li>✔ Priority Support</li>
+                    <li>✔ 100 GB Storage</li>
+                </ul>
+
+                <button class="start-btn" data-plan="Pro">
+                    Get Started
+                </button>
+
+            </div>
+
+            <!-- Enterprise Plan -->
+
+            <div class="card">
+
+                <span class="badge best">BEST VALUE</span>
+
+                <h2>Enterprise</h2>
+
+                <p>For businesses</p>
+
+                <h3 class="price" data-monthly="999" data-yearly="9990">
+                    ₹999 <small>/month</small>
+                </h3>
+
+                <ul>
+                    <li>✔ Unlimited Projects</li>
+                    <li>✔ 24/7 Support</li>
+                    <li>✔ Unlimited Storage</li>
+                </ul>
+
+                <button class="start-btn" data-plan="Enterprise">
+                    Get Started
+                </button>
+
+            </div>
+
+        </div>
+
+        <p class="footer">
+            Choose the perfect plan for your needs.
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
